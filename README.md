@@ -22,8 +22,8 @@ counts as a confirmed vulnerability.
 
 ```bash
 mkdir anvy && cd anvy
-git clone -b feature-adjustments https://github.com/earljonas/anvys-hub.git   # the target
-git clone https://github.com/Kellenosaur/secassess.git secassess             # the platform
+git clone https://github.com/earljonas/anvys-hub.git                # the target
+git clone https://github.com/Kellenosaur/secassess.git secassess    # the platform
 ```
 
 ### 2. Set up the target, Anvy's Hub (port 8000)
